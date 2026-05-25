@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Formulario de Registro</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #0f0f0f, #1a1a2e);
+            color: black;
+        }
+
+        header {
+            text-align: center;
+            padding: 40px;
+            background: linear-gradient(90deg, #00d4ff, #7a00ff);
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 40px;
+        }
+
+        .container {
+            max-width: 600px;
+            margin: auto;
+            padding: 30px;
+        }
+
+        .form-box {
+            background: rgba(255,255,255,0.05);
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 0 15px rgba(0,212,255,0.2);
+        }
+
+        label {
+            display: block;
+            margin-top: 15px;
+            margin-bottom: 5px;
+            color: #00d4ff;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 10px;
+            border: none;
+            border-radius: 8px;
+            outline: none;
+            background: rgba(255,255,255,0.1);
+            color: black;
+        }
+
+        textarea {
+            resize: none;
+            height: 80px;
+        }
+
+        button {
+            width: 100%;
+            margin-top: 20px;
+            padding: 12px;
+            border: none;
+            border-radius: 10px;
+            background: linear-gradient(90deg, #00d4ff, #7a00ff);
+            color: black;
+            font-size: 16px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            transform: scale(1.05);
+        }
+
+        .footer {
+            text-align: center;
+            padding: 20px;
+            font-size: 13px;
+            opacity: 0.7;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<header>
+    <h1>🧾 Formulario de Registro</h1>
+    <p>Proyecto HTML - Desarrollo Web</p>
+</header>
+
+<div class="container">
+
+    <div class="form-box">
+
+        <form>
+
+            <label>Nombre y Apellido</label>
+            <input type="text" placeholder="Escribe tu nombre">
+
+            <label>Correo electrónico</label>
+            <input type="email" placeholder="ejemplo@gmail.com">
+
+            <label>Contraseña</label>
+            <input type="password" placeholder="********">
+
+            <label>Sexo</label>
+            <select>
+                <option>Seleccionar</option>
+                <option>Masculino</option>
+                <option>Femenino</option>
+                <option>Otro</option>
+            </select>
+
+            <label>Comentarios</label>
+            <textarea placeholder="Escribe algo..."></textarea>
+
+            <button type="submit">Enviar</button>
+
+        </form>
+
+    </div>
+
+</div>
+
+<div class="footer">
+    ✔ Formulario HTML - Proyecto completo - Alejandro Huerta
+</div>
+
+</body>
+
+</html>

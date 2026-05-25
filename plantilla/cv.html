@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CV - Alejandro Huerta</title>
+
+<style>
+    *{
+        margin:0;
+        padding:0;
+        box-sizing:border-box;
+        font-family:'Segoe UI', sans-serif;
+    }
+
+    body{
+        background:#000;
+        color:#e5e7eb;
+        display:flex;
+        justify-content:center;
+        align-items:center;
+        min-height:100vh;
+        padding:20px;
+    }
+
+    /* ANIMACIÓN DE ENTRADA */
+    .card{
+        width:100%;
+        max-width:850px;
+        background:#0a0a0a;
+        border-radius:18px;
+        overflow:hidden;
+        border:1px solid #1a1a1a;
+        box-shadow:0 0 40px rgba(0,0,0,0.9);
+
+        opacity:0;
+        transform:translateY(20px);
+        animation:fadeIn 0.8s ease forwards;
+    }
+
+    @keyframes fadeIn{
+        to{
+            opacity:1;
+            transform:translateY(0);
+        }
+    }
+
+    .header{
+        background:linear-gradient(135deg,#052e1b,#16a34a);
+        padding:35px;
+        text-align:center;
+        color:white;
+    }
+
+    .header h1{
+        font-size:34px;
+    }
+
+    .header p{
+        opacity:0.85;
+        font-size:14px;
+        margin-top:5px;
+    }
+
+    .content{
+        padding:25px;
+        display:grid;
+        grid-template-columns:1fr 1fr;
+        gap:15px;
+    }
+
+    .box{
+        background:#050505;
+        padding:18px;
+        border-radius:14px;
+        border:1px solid #1f1f1f;
+        transition:0.25s;
+    }
+
+    .box:hover{
+        transform:translateY(-5px);
+        border-color:#16a34a;
+        box-shadow:0 0 18px rgba(22,163,74,0.2);
+    }
+
+    .box h2{
+        color:#22c55e;
+        margin-bottom:10px;
+    }
+
+    .full{
+        grid-column:1 / -1;
+    }
+
+    .badge{
+        display:inline-block;
+        background:#0b0b0b;
+        border:1px solid #16a34a;
+        color:#86efac;
+        padding:5px 10px;
+        margin:4px;
+        border-radius:8px;
+        font-size:13px;
+    }
+
+    ul{
+        margin-left:20px;
+        color:#cbd5e1;
+    }
+
+    /* LINKS */
+    a{
+        color:#86efac;
+        text-decoration:none;
+    }
+
+    a:hover{
+        text-decoration:underline;
+    }
+
+    /* BOTÓN */
+    .btn{
+        display:inline-block;
+        margin-top:10px;
+        padding:10px 15px;
+        background:#16a34a;
+        color:black;
+        font-weight:bold;
+        border-radius:10px;
+        text-decoration:none;
+        transition:0.3s;
+    }
+
+    .btn:hover{
+        background:#22c55e;
+    }
+
+    footer{
+        text-align:center;
+        padding:15px;
+        color:#6b7280;
+        font-size:13px;
+        border-top:1px solid #1a1a1a;
+    }
+
+    @media(max-width:700px){
+        .content{
+            grid-template-columns:1fr;
+        }
+    }
+</style>
+
+</head>
+
+<body>
+
+<div class="card">
+
+    <div class="header">
+        <div class="profile"></div>
+        <h1>Alejandro Huerta</h1>
+        <p>Estudiante de Informática | Desarrollo Web</p>
+    </div>
+
+    <div class="content">
+
+        <div class="box full">
+            <h2>Sobre mí</h2>
+            <p>
+                Soy estudiante de informática interesado en tecnología y desarrollo web.
+                Me gusta aprender y crear páginas modernas y profesionales.
+            </p>
+        </div>
+
+        <div class="box">
+            <h2>Estudios</h2>
+            <p>Carrera de Informática con formación en programación, web y sistemas.</p>
+        </div>
+
+        <div class="box">
+            <h2>Habilidades</h2>
+            <span class="badge">HTML</span>
+            <span class="badge">CSS</span>
+            <span class="badge">Computación</span>
+            <span class="badge">Web Design</span>
+            <span class="badge">Aprendizaje rápido</span>
+        </div>
+
+        <div class="box">
+            <h2>Experiencia</h2>
+            <p>Prácticas escolares en desarrollo web con HTML y CSS.</p>
+        </div>
+
+        <div class="box">
+            <h2>Proyectos</h2>
+            <ul>
+                <li>CV digital</li>
+                <li>Formularios web</li>
+                <li>Páginas informativas</li>
+                <li>Mini sitios web</li>
+            </ul>
+        </div>
+
+        <div class="box">
+            <h2>Contacto</h2>
+            <p><b>Instagram:</b> <a href="https://www.instagram.com/ale_huertaa_?igsh=MTFiZGVjbTh4cW1sbg==">Ale Huerta</a></p>
+            <p><b>Facebook:</b> Alejandro Ulises Huerta</p>
+            <p><b>Correo:</b> <a href="mailto:ulisesalejandrohuerta16@gmail.com">alehuerta@gmail.com</a></p>
+            <p><b>Tel:</b> <a href="https://wa.me/595994684542" target="_blank">
+                Enviar WhatsApp
+            </a>
+            </p>
+
+            <a class="btn" href="mailto:alehuerta@">Contactarme</a>
+        </div>
+
+    </div>
+
+    <footer>© 2026 - CV Web de Alejandro Huerta</footer>
+
+</div>
+
+</body>
+</html>

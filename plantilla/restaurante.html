@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Restaurante - Menú</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #1a1a1a, #2c2c54);
+            color: white;
+        }
+
+        header {
+            text-align: center;
+            padding: 40px;
+            background: rgba(0,0,0,0.5);
+        }
+
+        header h1 {
+            font-size: 40px;
+            color: #ffcc00;
+            margin: 0;
+        }
+
+        header p {
+            opacity: 0.8;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: rgba(255,255,255,0.08);
+            padding: 20px;
+            border-radius: 12px;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            background: rgba(255,255,255,0.12);
+        }
+
+        h2 {
+            color: #00d4ff;
+        }
+
+        ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        ul li {
+            padding: 8px;
+            margin: 6px 0;
+            background: rgba(255,255,255,0.1);
+            border-radius: 8px;
+        }
+
+        .footer {
+            text-align: center;
+            padding: 20px;
+            font-size: 13px;
+            opacity: 0.7;
+        }
+
+        .badge {
+            display: inline-block;
+            padding: 5px 10px;
+            background: #ffcc00;
+            color: black;
+            border-radius: 20px;
+            font-size: 12px;
+            margin-bottom: 10px;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<header>
+    <h1>🍽️ Restaurante El Buen Sabor</h1>
+    <p>Menú digital del restaurante</p>
+</header>
+
+<div class="container">
+
+    <div class="grid">
+
+        <div class="card">
+            <span class="badge">🍔 Comidas</span>
+            <h2>Menú Principal</h2>
+            <ul>
+                <li>Hamburguesa Clásica</li>
+                <li>Pizza Especial</li>
+                <li>Pollo frito</li>
+                <li>Hot Dog</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <span class="badge">🥤 Bebidas</span>
+            <h2>Refrescos</h2>
+            <ul>
+                <li>Coca Cola</li>
+                <li>Fanta</li>
+                <li>Jugo natural</li>
+                <li>Agua mineral</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <span class="badge">🍰 Postres</span>
+            <h2>Dulces</h2>
+            <ul>
+                <li>Torta de chocolate</li>
+                <li>Helado</li>
+                <li>Flan</li>
+                <li>Brownie</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <span class="badge">📍 Info</span>
+            <h2>Contacto</h2>
+            <p>📍 Asunción, Paraguay</p>
+            <p>📞 +595 994 684 542
+            </p>
+            <p>🕒 08:00 - 22:00</p>
+        </div>
+
+    </div>
+
+</div>
+
+<div class="footer">
+    ✔ Proyecto restaurante HTML - Alejandro Huerta
+</div>
+
+</body>
+
+</html>

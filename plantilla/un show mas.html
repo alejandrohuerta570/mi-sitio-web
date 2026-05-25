@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Un Show Más - Fanpage</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: radial-gradient(circle, #0d0d0d, #1b1b2a);
+            color: white;
+        }
+
+        header {
+            text-align: center;
+            padding: 50px;
+            background: linear-gradient(90deg, #00d4ff, #6a00ff);
+        }
+
+        header h1 {
+            font-size: 45px;
+            margin: 0;
+        }
+
+        header p {
+            margin-top: 10px;
+            opacity: 0.9;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        .card {
+            background: rgba(255,255,255,0.06);
+            border: 1px solid rgba(255,255,255,0.1);
+            padding: 20px;
+            border-radius: 14px;
+            margin-bottom: 20px;
+        }
+
+        h2 {
+            color: #00ffcc;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+            gap: 15px;
+        }
+
+        .character {
+            background: rgba(255,255,255,0.08);
+            border-radius: 12px;
+            padding: 15px;
+            text-align: center;
+            transition: 0.3s;
+        }
+
+        .character:hover {
+            transform: translateY(-5px);
+            background: rgba(255,255,255,0.12);
+        }
+
+        .character img {
+            width: 90px;
+            height: 90px;
+            border-radius: 50%;
+            border: 2px solid #00d4ff;
+            object-fit: cover;
+        }
+
+        .name {
+            font-size: 18px;
+            margin-top: 10px;
+            color: #00d4ff;
+        }
+
+        .info {
+            font-size: 13px;
+            opacity: 0.8;
+            margin-top: 5px;
+        }
+
+        .footer {
+            text-align: center;
+            padding: 20px;
+            font-size: 13px;
+            opacity: 0.7;
+        }
+
+        .tag {
+            display: inline-block;
+            background: #6a00ff;
+            padding: 5px 10px;
+            border-radius: 20px;
+            font-size: 12px;
+            margin-bottom: 10px;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<header>
+    <h1>🎬 Un Show Más</h1>
+    <p>Fanpage oficial - personajes y descripción</p>
+</header>
+
+<div class="container">
+
+    <div class="card">
+        <span class="tag">📺 Serie animada</span>
+        <h2>📖 Historia</h2>
+        <p>
+            “Un Show Más” es una serie animada que sigue la vida de Mordecai y Rigby,
+            dos amigos que trabajan en un parque y siempre evitan sus responsabilidades,
+            terminando en situaciones surrealistas, cómicas y a veces peligrosas.
+        </p>
+        <p>
+            La serie mezcla humor absurdo, amistad y aventuras en cada episodio,
+            convirtiéndose en una de las animaciones más populares de Cartoon Network.
+        </p>
+    </div>
+
+    <div class="card">
+        <h2>⭐ Personajes principales</h2>
+
+        <div class="grid">
+
+            <div class="character">
+                <img src="Mordecaii_png.webp" alt="Mordecai">
+                <div class="name">Mordecai</div>
+                <div class="info">Pájaro azul, responsable (a veces) y mejor amigo de Rigby.</div>
+            </div>
+
+            <div class="character">
+                <img src="Rigby_png.webp" alt="Rigby">
+                <div class="name">Rigby</div>
+                <div class="info">Mapache rebelde, flojo y siempre mete problemas.</div>
+            </div>
+
+            <div class="character">
+                <img src="Benson_png.webp" alt="Benson">
+                <div class="name">Benson</div>
+                <div class="info">Jefe del parque, siempre enojado con Mordecai y Rigby.</div>
+            </div>
+
+            <div class="character">
+                <img src="Skips_png.webp" alt="Pops">
+                <div class="name">Skips</div>
+                <div class="info">Personaje amable, inocente y muy optimista.</div>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="card">
+        <h2>🎯 Opinión personal</h2>
+        <p>
+            Es una serie muy divertida por su humor absurdo y sus situaciones inesperadas.
+            Los personajes tienen personalidades muy distintas, lo que hace la serie entretenida.
+        </p>
+    </div>
+
+</div>
+
+<div class="footer">
+    ✔ Fanpage creada por Alejandro Huerta - Proyecto HTML
+</div>
+
+</body>
+
+</html>

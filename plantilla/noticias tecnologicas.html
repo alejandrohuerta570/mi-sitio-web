@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Noticias Tecnológicas</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #0b0f19;
+            color: white;
+        }
+
+        header {
+            text-align: center;
+            padding: 40px;
+            background: linear-gradient(90deg, #00d4ff, #6a00ff);
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 40px;
+        }
+
+        header p {
+            margin-top: 10px;
+            opacity: 0.9;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        .news-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: rgba(255,255,255,0.05);
+            border: 1px solid rgba(255,255,255,0.1);
+            border-radius: 12px;
+            padding: 15px;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            background: rgba(255,255,255,0.08);
+        }
+
+        .card h2 {
+            color: #00d4ff;
+            font-size: 18px;
+        }
+
+        .date {
+            font-size: 12px;
+            opacity: 0.6;
+        }
+
+        .footer {
+            text-align: center;
+            padding: 20px;
+            margin-top: 20px;
+            font-size: 13px;
+            opacity: 0.7;
+        }
+
+        .tag {
+            display: inline-block;
+            padding: 5px 10px;
+            background: #6a00ff;
+            border-radius: 20px;
+            font-size: 12px;
+            margin-bottom: 10px;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<header>
+    <h1>📰 Noticias Tecnológicas</h1>
+    <p>Últimas novedades del mundo de la tecnología</p>
+</header>
+
+<div class="container">
+
+    <div class="news-grid">
+
+        <div class="card">
+            <span class="tag">IA</span>
+            <h2>La inteligencia artificial avanza rápidamente</h2>
+            <p class="date">Publicado: 2026</p>
+            <p>
+                La IA está transformando el mundo, mejorando la automatización,
+                la educación y el desarrollo de software.
+            </p>
+        </div>
+
+        <div class="card">
+            <span class="tag">Gaming</span>
+            <h2>Nuevas consolas más potentes</h2>
+            <p class="date">Publicado: 2026</p>
+            <p>
+                Las empresas de videojuegos están lanzando consolas con gráficos
+                más realistas y mayor rendimiento.
+            </p>
+        </div>
+
+        <div class="card">
+            <span class="tag">Ciberseguridad</span>
+            <h2>Aumento de ataques informáticos</h2>
+            <p class="date">Publicado: 2026</p>
+            <p>
+                La seguridad digital es cada vez más importante debido al aumento
+                de ataques y robos de información.
+            </p>
+        </div>
+
+        <div class="card">
+            <span class="tag">Web</span>
+            <h2>El desarrollo web sigue creciendo</h2>
+            <p class="date">Publicado: 2026</p>
+            <p>
+                Cada vez más personas aprenden HTML, CSS y JavaScript para crear
+                sitios modernos y profesionales.
+            </p>
+        </div>
+
+    </div>
+
+</div>
+
+<div class="footer">
+    ✔ Proyecto de noticias tecnológicas - Alejandro Huerta
+</div>
+
+</body>
+
+</html>
